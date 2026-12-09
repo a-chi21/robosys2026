@@ -17,8 +17,8 @@
 
 ## インストール
 
-```bash
-$ git clone git@github.com:a-chi21/robosys2026.git
+```
+$ git clone https://github.com/a-chi21/robosys2026.git
 $ cd robosys2026
 $ chmod +x omikuji
 ```
